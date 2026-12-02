@@ -1,0 +1,183 @@
+{
+  "sitio": {
+    "nombre": "RELAXIONAL",
+    "dominio": "relaxional.com"
+  },
+  "enlaces": {
+    "skool": "https://www.skool.com/relaxional-9569/about",
+    "instagram": "https://www.instagram.com/relaxional/",
+    "politicaPrivacidad": "",
+    "avisoLegal": ""
+  },
+  "contacto": {
+    "correo": "",
+    "whatsapp": "",
+    "instagramUsuario": "@relaxional",
+    "ambito": "",
+    "responsableDatos": ""
+  },
+  "formulario": {
+    "endpoint": "/",
+    "proveedor": "netlify",
+    "metodo": "POST"
+  },
+  "hero": {
+    "antetitulo": "Un espacio para ti",
+    "titular": "Conecta.\nExplora.\nTransforma.",
+    "texto": "Un espacio de bienestar en el que escucharte y desarrollar tu creatividad. Una comunidad para personas que quieren cuidarse y conectar."
+  },
+  "pilares": [
+    {
+      "id": "emo",
+      "nombre": "Bienestar emocional",
+      "color": "#9BAA83",
+      "descripcion": "Conocernos, entender lo que sentimos y descubrir herramientas que nos ayuden a vivir con mayor equilibrio.",
+      "ejemplos": [
+        "Prácticas guiadas para hacer una pausa",
+        "Conversaciones con profesionales",
+        "Lecturas y reflexiones para pensar con calma"
+      ]
+    },
+    {
+      "id": "cuerpo",
+      "nombre": "Cuerpo y vitalidad",
+      "color": "#E8A044",
+      "descripcion": "Mover nuestro cuerpo, alimentarnos, descansar y construir hábitos que nos ayuden a sentirnos bien y recuperar nuestra energía.",
+      "ejemplos": [
+        "Yoga y movilidad accesibles",
+        "Estiramientos para el día a día",
+        "Movimiento en grupo"
+      ]
+    },
+    {
+      "id": "crea",
+      "nombre": "Expresión creativa",
+      "color": "#E98B8E",
+      "descripcion": "Crear, experimentar y encontrar nuevas formas de expresarnos. Sin necesidad de saber hacerlo bien. Simplemente permitiéndonos explorar.",
+      "ejemplos": [
+        "Talleres de escritura",
+        "Cerámica y barro",
+        "Procesos creativos para empezar desde cero"
+      ]
+    },
+    {
+      "id": "encuentro",
+      "nombre": "Encuentro y conexión",
+      "color": "#397494",
+      "descripcion": "Compartir experiencias, conocer personas, crear vínculos, sentir que formamos parte de algo.",
+      "ejemplos": [
+        "Conversaciones alrededor de una mesa",
+        "Comidas y ceremonias del té",
+        "Actividades culturales en compañía"
+      ]
+    }
+  ],
+  "dentroDeSkool": [
+    {
+      "pilar": "emo",
+      "titulo": "Contenidos",
+      "texto": "Lecturas, materiales y reflexiones ordenados por pilares, para volver a ellos cuando quieras."
+    },
+    {
+      "pilar": "cuerpo",
+      "titulo": "Vídeos",
+      "texto": "Prácticas grabadas de movimiento, movilidad y estiramientos que puedes seguir desde casa."
+    },
+    {
+      "pilar": "crea",
+      "titulo": "Prácticas y actividades",
+      "texto": "Propuestas guiadas y actividades en línea para probar algo nuevo, a tu ritmo."
+    },
+    {
+      "pilar": "encuentro",
+      "titulo": "Un espacio de intercambio",
+      "texto": "Un tablón donde presentarte, compartir lo que haces, hacer preguntas y conversar con otras personas."
+    }
+  ],
+  "faq": [
+    {
+      "p": "¿Necesito experiencia previa?",
+      "r": "No. Las propuestas están pensadas para personas que quieren probar cosas nuevas. Da igual si nunca has hecho yoga, tocado barro o escrito nada más allá de la lista de la compra."
+    },
+    {
+      "p": "¿Puedo participar desde casa?",
+      "r": "Sí. La comunidad, los vídeos, los contenidos y las actividades en línea están en Skool, y puedes entrar desde el ordenador o el móvil cuando te venga bien. Los encuentros presenciales son una opción más, no una obligación."
+    },
+    {
+      "p": "¿Cómo sabré si un taller tiene un coste adicional?",
+      "r": "Cada convocatoria lo indica en su ficha de la agenda antes de que te apuntes: fecha, lugar, modalidad y precio, si lo tiene."
+    },
+    {
+      "p": "¿Cuánto cuesta formar parte?",
+      "r": "Estamos cerrando las condiciones para unirse a la comunidad. Si envías el formulario, el equipo te las contará personalmente y sin compromiso."
+    },
+    {
+      "p": "¿Qué pasa cuando envío el formulario?",
+      "r": "Nos dices que te interesa RELAXIONAL. No es una inscripción ni un pago. Una persona del equipo te escribirá para explicarte los siguientes pasos y tú decides si quieres seguir."
+    },
+    {
+      "p": "Nunca he usado Skool. ¿Me va a costar?",
+      "r": "Es bastante sencillo. Recibirás una invitación, crearás tu cuenta con tu correo y entrarás directamente en la comunidad. Si te atascas, puedes escribirnos."
+    },
+    {
+      "p": "¿Dónde se hacen los encuentros presenciales?",
+      "r": "El lugar se indica en cada convocatoria. Puedes consultarlas en la agenda de Experiencias."
+    }
+  ],
+  "tiposDeExperiencia": [
+    {
+      "pilar": "crea",
+      "titulo": "Talleres de cerámica",
+      "texto": "Trabajar el barro con las manos, sin prisa y sin necesidad de saber hacerlo."
+    },
+    {
+      "pilar": "crea",
+      "titulo": "Talleres de escritura",
+      "texto": "Escribir a partir de propuestas sencillas y, si te apetece, compartirlo en voz alta."
+    },
+    {
+      "pilar": "cuerpo",
+      "titulo": "Movimiento y yoga en grupo",
+      "texto": "Prácticas de movilidad, estiramientos y yoga adaptadas a distintos niveles."
+    },
+    {
+      "pilar": "emo",
+      "titulo": "Conversaciones y círculos de escucha",
+      "texto": "Espacios para hablar de cómo estamos, con respeto y sin juicios."
+    },
+    {
+      "pilar": "encuentro",
+      "titulo": "Comidas y ceremonias del té",
+      "texto": "Compartir mesa como excusa para conocerse y conversar."
+    },
+    {
+      "pilar": "encuentro",
+      "titulo": "Actividades culturales",
+      "texto": "Salidas, visitas y experiencias para descubrir cosas en compañía."
+    }
+  ],
+  "textos": {
+    "queEsFrase": "RELAXIONAL nace de la necesidad de volver a lo esencial: cuidarte, crear y compartir con otras personas.",
+    "queEsParrafo1": "Es un proyecto de bienestar, crecimiento personal y conexión humana que reúne contenidos, experiencias y comunidad. Aquí puedes probar una práctica de movimiento, apuntarte a un taller de cerámica o quedarte a una conversación sin tener que elegir una sola disciplina.",
+    "queEsParrafo2": "Una parte ocurre en línea, en una comunidad privada a la que entras cuando te viene bien. La otra ocurre en persona, en talleres y encuentros donde se comparte mesa, barro o esterilla. No necesitas experiencia previa.",
+    "filosofiaHacer": "Acercar el bienestar a la vida de cada día, con prácticas y experiencias para cuidar el cuerpo y las emociones, explorar la creatividad y conocer a otras personas.",
+    "filosofiaRumbo": "Una comunidad cercana y con calidad humana, donde el bienestar se vive en compañía y cada persona encuentra lo que le sirve a su propio ritmo.",
+    "valores": [
+      "A tu ritmo",
+      "Sin presión ni comparaciones",
+      "Con curiosidad",
+      "Explicado con honestidad"
+    ],
+    "skool1": "Skool es una plataforma en línea donde se reúnen comunidades. Piensa en ella como una sala común con estanterías: en un lado encuentras los materiales ordenados y, en otro, un tablón donde la gente escribe, comenta y pregunta.",
+    "skool2": "Funciona desde el navegador del ordenador o del móvil. Cuando formes parte, recibirás una invitación para crear tu cuenta con tu correo y una contraseña.",
+    "skool3": "No hace falta saber de tecnología: si usas el correo o un grupo de mensajería, sabrás moverte por Skool."
+  },
+  "experiencias": [],
+  "equipo": [],
+  "intereses": [
+    "La comunidad en línea",
+    "Los talleres y encuentros presenciales",
+    "Las dos cosas",
+    "Todavía no lo sé"
+  ]
+}

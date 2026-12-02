@@ -1,0 +1,114 @@
+backend:
+  name: git-gateway
+  branch: main
+locale: es
+media_folder: img/subidas
+public_folder: img/subidas
+collections:
+  - name: web
+    label: Contenido de la web
+    files:
+      - name: contenido
+        label: Textos, agenda, enlaces y equipo
+        file: content.json
+        format: json
+        fields:
+          - label: "Agenda: talleres y encuentros"
+            name: experiencias
+            widget: list
+            summary: "{{fields.fechaISO}} · {{fields.titulo}}"
+            hint: "Las fechas pasadas aparecen solas en «Lo que ya hemos compartido»."
+            fields:
+              - {label: Título, name: titulo, widget: string}
+              - {label: Pilar, name: pilar, widget: select, options: [{label: "Bienestar emocional", value: emo}, {label: "Cuerpo y vitalidad", value: cuerpo}, {label: "Expresión creativa", value: crea}, {label: "Encuentro y conexión", value: encuentro}]}
+              - {label: Fecha, name: fechaISO, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD"}
+              - {label: "Horario (opcional)", name: hora, widget: string, required: false, hint: "Ej.: 10:00–13:00"}
+              - {label: Imagen, name: imagen, widget: image, required: false}
+              - {label: "Descripción de la imagen (accesibilidad)", name: alt, widget: string, required: false}
+              - {label: "Descripción breve", name: descripcion, widget: text}
+              - {label: Modalidad, name: modalidad, widget: select, options: [Presencial, En línea]}
+              - {label: Lugar, name: lugar, widget: string, required: false}
+              - {label: "Precio (vacío si no está definido)", name: precio, widget: string, required: false}
+              - {label: "Enlace de inscripción o información", name: enlace, widget: string, required: false}
+              - {label: "Texto del botón", name: textoEnlace, widget: string, default: "Inscribirme"}
+          - label: Enlaces
+            name: enlaces
+            widget: object
+            fields:
+              - {label: "Acceso de miembros (URL de Skool)", name: skool, widget: string, required: false}
+              - {label: "Instagram (URL)", name: instagram, widget: string, required: false}
+              - {label: "Política de privacidad (URL)", name: politicaPrivacidad, widget: string, required: false}
+              - {label: "Aviso legal (URL)", name: avisoLegal, widget: string, required: false}
+          - label: Contacto
+            name: contacto
+            widget: object
+            fields:
+              - {label: "Correo del equipo", name: correo, widget: string, required: false}
+              - {label: "WhatsApp (con prefijo, solo cifras: 34600000000)", name: whatsapp, widget: string, required: false}
+              - {label: "Usuario de Instagram", name: instagramUsuario, widget: string, required: false}
+              - {label: "Ámbito geográfico", name: ambito, widget: string, required: false}
+              - {label: "Responsable de los datos (nombre y NIF)", name: responsableDatos, widget: string, required: false}
+          - label: Portada
+            name: hero
+            widget: object
+            fields:
+              - {label: "Frase sobre el titular", name: antetitulo, widget: string}
+              - {label: "Titular (una línea por renglón)", name: titular, widget: text}
+              - {label: Texto, name: texto, widget: text}
+          - label: "Textos: Qué es RELAXIONAL, filosofía y Skool"
+            name: textos
+            widget: object
+            fields:
+              - {label: "Qué es RELAXIONAL · frase destacada", name: queEsFrase, widget: text}
+              - {label: "Qué es RELAXIONAL · primer párrafo", name: queEsParrafo1, widget: text}
+              - {label: "Qué es RELAXIONAL · segundo párrafo", name: queEsParrafo2, widget: text}
+              - {label: "Filosofía · Lo que queremos hacer", name: filosofiaHacer, widget: text}
+              - {label: "Filosofía · Hacia dónde vamos", name: filosofiaRumbo, widget: text}
+              - {label: "Valores (etiquetas bajo la filosofía)", name: valores, widget: list}
+              - {label: "Página Comunidad · ¿Qué es Skool? párrafo 1", name: skool1, widget: text}
+              - {label: "Página Comunidad · ¿Qué es Skool? párrafo 2", name: skool2, widget: text}
+              - {label: "Página Comunidad · ¿Qué es Skool? párrafo 3", name: skool3, widget: text}
+          - label: "Equipo (solo se publica con nombre, biografía y foto)"
+            name: equipo
+            widget: list
+            fields:
+              - {label: Nombre, name: nombre, widget: string}
+              - {label: Rol, name: rol, widget: string, required: false}
+              - {label: Biografía, name: bio, widget: text}
+              - {label: Foto, name: foto, widget: image}
+              - {label: "Descripción de la foto", name: alt, widget: string, required: false}
+          - label: Preguntas frecuentes
+            name: faq
+            widget: list
+            summary: "{{fields.p}}"
+            fields:
+              - {label: Pregunta, name: p, widget: string}
+              - {label: Respuesta, name: r, widget: text}
+          - label: Pilares
+            name: pilares
+            widget: list
+            allow_add: false
+            summary: "{{fields.nombre}}"
+            fields:
+              - {label: "Identificador (no cambiar)", name: id, widget: hidden}
+              - {label: "Nombre (no cambiar)", name: nombre, widget: string}
+              - {label: "Color (no cambiar)", name: color, widget: hidden}
+              - {label: Descripción, name: descripcion, widget: text}
+              - {label: Ejemplos, name: ejemplos, widget: list, field: {label: Ejemplo, name: ejemplo, widget: string}}
+          - label: Qué hay dentro de Skool
+            name: dentroDeSkool
+            widget: list
+            fields:
+              - {label: Pilar, name: pilar, widget: select, options: [emo, cuerpo, crea, encuentro]}
+              - {label: Título, name: titulo, widget: string}
+              - {label: Texto, name: texto, widget: text}
+          - label: Tipos de experiencia
+            name: tiposDeExperiencia
+            widget: list
+            fields:
+              - {label: Pilar, name: pilar, widget: select, options: [emo, cuerpo, crea, encuentro]}
+              - {label: Título, name: titulo, widget: string}
+              - {label: Texto, name: texto, widget: text}
+          - {label: "Opciones de «¿Qué te interesa?»", name: intereses, widget: list}
+          - {label: Sitio, name: sitio, widget: object, collapsed: true, fields: [{label: Nombre, name: nombre, widget: string}, {label: Dominio, name: dominio, widget: string, required: false}]}
+          - {label: "Formulario (técnico)", name: formulario, widget: object, collapsed: true, fields: [{label: Endpoint, name: endpoint, widget: string}, {label: Proveedor, name: proveedor, widget: string}, {label: Método, name: metodo, widget: string}]}
