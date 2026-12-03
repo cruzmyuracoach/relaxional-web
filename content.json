@@ -5,13 +5,14 @@
   },
   "enlaces": {
     "skool": "https://www.skool.com/relaxional-9569/about",
+    "skoolVisible": false,
     "instagram": "https://www.instagram.com/relaxional/",
     "politicaPrivacidad": "",
     "avisoLegal": ""
   },
   "contacto": {
-    "correo": "",
-    "whatsapp": "",
+    "correo": "info@relaxional.com",
+    "whatsapp": "34659735462",
     "instagramUsuario": "@relaxional",
     "ambito": "",
     "responsableDatos": ""
@@ -101,7 +102,7 @@
     },
     {
       "p": "¿Puedo participar desde casa?",
-      "r": "Sí. La comunidad, los vídeos, los contenidos y las actividades en línea están en Skool, y puedes entrar desde el ordenador o el móvil cuando te venga bien. Los encuentros presenciales son una opción más, no una obligación."
+      "r": "Sí. La comunidad en línea, con vídeos, contenidos y actividades, está pensada para que participes desde casa, desde el ordenador o el móvil, cuando te venga bien. Los encuentros presenciales son una opción más, no una obligación."
     },
     {
       "p": "¿Cómo sabré si un taller tiene un coste adicional?",
@@ -116,6 +117,7 @@
       "r": "Nos dices que te interesa RELAXIONAL. No es una inscripción ni un pago. Una persona del equipo te escribirá para explicarte los siguientes pasos y tú decides si quieres seguir."
     },
     {
+      "soloSiSkool": true,
       "p": "Nunca he usado Skool. ¿Me va a costar?",
       "r": "Es bastante sencillo. Recibirás una invitación, crearás tu cuenta con tu correo y entrarás directamente en la comunidad. Si te atascas, puedes escribirnos."
     },

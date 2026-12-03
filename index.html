@@ -2,6 +2,7 @@
 <html lang="es-ES">
 <head>
 <meta charset="utf-8">
+<script>/* Enlaces de invitación y recuperación del panel */if(/(invite|recovery|confirmation|email_change)_token=/.test(location.hash)){location.replace("/admin/"+location.hash);}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="only light">
 <meta name="supported-color-schemes" content="light">
@@ -320,6 +321,7 @@ section{padding:clamp(64px, 9vw, 112px) 0}
 .inside h3{font-size:1.3rem; margin-bottom:6px}
 .inside p{color:var(--ink-2); margin:0; font-size:1rem}
 @media (max-width:900px){ .skool-explain{grid-template-columns:1fr} }
+.skool-explain.solo{grid-template-columns:1fr; max-width:820px}
 .faq{max-width:860px}
 .faq details{border-top:1px solid var(--line)}
 .faq details:last-child{border-bottom:1px solid var(--line)}
@@ -556,11 +558,20 @@ footer .lazy-cat{width:150px; margin-top:18px}
   <header class="phead">
     <div class="wrap">
       <div>
+        <div data-skool-on>
         <h1 tabindex="-1">La comunidad de RELAXIONAL vive en Skool</h1>
         <p class="lead">Es el espacio privado de los miembros: ahí están los vídeos, los contenidos, las prácticas y las conversaciones con el resto de la comunidad.</p>
         <div class="ctas">
           <span class="access" data-access="big"></span>
           <a class="link" href="#contacto" data-cta="comunidad-cabecera">¿Aún no formas parte? Quiero formar parte</a>
+        </div>
+        </div>
+        <div data-skool-off hidden>
+        <h1 tabindex="-1">La comunidad en línea de RELAXIONAL</h1>
+        <p class="lead">Un espacio privado para los miembros, con vídeos, contenidos, prácticas y conversaciones con el resto de la comunidad. Lo estamos preparando con calma: si quieres estar entre las primeras personas en entrar, déjanos tus datos.</p>
+        <div class="ctas">
+          <a class="btn" href="#contacto" data-cta="comunidad-proximamente">Quiero que me aviséis</a>
+        </div>
         </div>
       </div>
       <div class="cat"><img class="mascot" src="img/mascota-karate.webp" alt="" width="520" height="643" decoding="async"></div>
@@ -569,7 +580,7 @@ footer .lazy-cat{width:150px; margin-top:18px}
 
   <section aria-labelledby="t-dentro">
     <div class="wrap skool-explain">
-      <div class="note">
+      <div class="note" data-skool-on>
         <h2>¿Qué es Skool?</h2>
         <p data-c="textos.skool1">Skool es una plataforma en línea donde se reúnen comunidades. Piensa en ella como una sala común con estanterías: en un lado encuentras los materiales ordenados y, en otro, un tablón donde la gente escribe, comenta y pregunta.</p>
         <p data-c="textos.skool2">Funciona desde el navegador del ordenador o del móvil. Cuando formes parte, recibirás una invitación para crear tu cuenta con tu correo y una contraseña.</p>
@@ -681,13 +692,14 @@ footer .lazy-cat{width:150px; margin-top:18px}
   "sitio": { "nombre": "RELAXIONAL", "dominio": "relaxional.com" },
   "enlaces": {
     "skool": "https://www.skool.com/relaxional-9569/about",
+    "skoolVisible": false,
     "instagram": "https://www.instagram.com/relaxional/",
     "politicaPrivacidad": "",
     "avisoLegal": ""
   },
   "contacto": {
-    "correo": "",
-    "whatsapp": "",
+    "correo": "info@relaxional.com",
+    "whatsapp": "34659735462",
     "instagramUsuario": "@relaxional",
     "ambito": "",
     "responsableDatos": ""
@@ -720,11 +732,11 @@ footer .lazy-cat{width:150px; margin-top:18px}
   ],
   "faq": [
     { "p": "¿Necesito experiencia previa?", "r": "No. Las propuestas están pensadas para personas que quieren probar cosas nuevas. Da igual si nunca has hecho yoga, tocado barro o escrito nada más allá de la lista de la compra." },
-    { "p": "¿Puedo participar desde casa?", "r": "Sí. La comunidad, los vídeos, los contenidos y las actividades en línea están en Skool, y puedes entrar desde el ordenador o el móvil cuando te venga bien. Los encuentros presenciales son una opción más, no una obligación." },
+    { "p": "¿Puedo participar desde casa?", "r": "Sí. La comunidad en línea, con vídeos, contenidos y actividades, está pensada para que participes desde casa, desde el ordenador o el móvil, cuando te venga bien. Los encuentros presenciales son una opción más, no una obligación." },
     { "p": "¿Cómo sabré si un taller tiene un coste adicional?", "r": "Cada convocatoria lo indica en su ficha de la agenda antes de que te apuntes: fecha, lugar, modalidad y precio, si lo tiene." },
     { "p": "¿Cuánto cuesta formar parte?", "r": "Estamos cerrando las condiciones para unirse a la comunidad. Si envías el formulario, el equipo te las contará personalmente y sin compromiso." },
     { "p": "¿Qué pasa cuando envío el formulario?", "r": "Nos dices que te interesa RELAXIONAL. No es una inscripción ni un pago. Una persona del equipo te escribirá para explicarte los siguientes pasos y tú decides si quieres seguir." },
-    { "p": "Nunca he usado Skool. ¿Me va a costar?", "r": "Es bastante sencillo. Recibirás una invitación, crearás tu cuenta con tu correo y entrarás directamente en la comunidad. Si te atascas, puedes escribirnos." },
+    { "soloSiSkool": true, "p": "Nunca he usado Skool. ¿Me va a costar?", "r": "Es bastante sencillo. Recibirás una invitación, crearás tu cuenta con tu correo y entrarás directamente en la comunidad. Si te atascas, puedes escribirnos." },
     { "p": "¿Dónde se hacen los encuentros presenciales?", "r": "El lugar se indica en cada convocatoria. Puedes consultarlas en la agenda de Experiencias." }
   ],
   "tiposDeExperiencia": [
@@ -809,7 +821,7 @@ var ICONS = {
 $('[data-inside]').innerHTML = C.dentroDeSkool.map(function(x){
   return '<li style="--t:'+TINT[x.pilar]+'"><span class="ic">'+ICONS[x.pilar]+'</span><div><h3>'+esc(x.titulo)+'</h3><p>'+esc(x.texto)+'</p></div></li>';
 }).join('');
-$('[data-faq]').innerHTML = C.faq.map(function(f){
+$('[data-faq]').innerHTML = C.faq.filter(function(f){ return !(f.soloSiSkool && !(isUrl(C.enlaces.skool) && C.enlaces.skoolVisible !== false)); }).map(function(f){
   return '<details><summary>'+esc(f.p)+'</summary><div class="ans"><p>'+esc(f.r)+'</p></div></details>';
 }).join('');
 
@@ -903,8 +915,12 @@ $$('[data-band]').forEach(function(el){
     '<a class="btn" href="#contacto" data-cta="banda-'+k+'">Quiero formar parte</a></div></div></div>';
 });
 
-/* Acceso de miembros */
-var skoolOk = isUrl(C.enlaces.skool);
+/* Acceso de miembros (se oculta todo lo de Skool si skoolVisible es false) */
+var skoolOk = isUrl(C.enlaces.skool) && C.enlaces.skoolVisible !== false;
+$$('[data-skool-on]').forEach(function(el){ el.hidden = !skoolOk; });
+$$('[data-skool-off]').forEach(function(el){ el.hidden = skoolOk; });
+if(!skoolOk){ var se=$('.skool-explain'); if(se) se.classList.add('solo'); }
+if(!skoolOk){ $$('[data-access]').forEach(function(el){ if(el.closest('[data-skool-off]')) return; el.remove(); }); }
 var KEY = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>';
 $$('[data-access]').forEach(function(el, i){
   var big = el.getAttribute('data-access')==='big';
@@ -1017,7 +1033,7 @@ window.addEventListener('resize', function(){ if(window.innerWidth>860 && !mnav.
 /* Rutas */
 var META = {
   inicio:['RELAXIONAL · Conecta. Explora. Transforma.','Un espacio de bienestar en el que escucharte y desarrollar tu creatividad. Una comunidad para personas que quieren cuidarse y conectar.'],
-  comunidad:['Comunidad · RELAXIONAL','Qué encontrarás en la comunidad de RELAXIONAL en Skool: contenidos, vídeos, prácticas y un espacio de intercambio. Preguntas frecuentes.'],
+  comunidad:['Comunidad · RELAXIONAL','Qué encontrarás en la comunidad en línea de RELAXIONAL: contenidos, vídeos, prácticas y un espacio de intercambio. Preguntas frecuentes.'],
   experiencias:['Experiencias y agenda · RELAXIONAL','Talleres de cerámica, escritura, movimiento y encuentros presenciales de RELAXIONAL. Consulta la agenda.']
 };
 var SUB = {'que-es':'inicio','pilares':'inicio','equipo':'inicio','contacto':'inicio','preguntas':'comunidad','agenda':'experiencias'};
@@ -1040,7 +1056,7 @@ function route(){
     if(t) requestAnimationFrame(function(){ t.scrollIntoView(); if(!t.hasAttribute('tabindex')) t.setAttribute('tabindex','-1'); t.focus({preventScroll:true}); });
   } else if(changed || h===page){
     window.scrollTo(0,0);
-    var h1=$('[data-page="'+page+'"] h1');
+    var h1=$$('[data-page="'+page+'"] h1').filter(function(x){ return !x.closest('[hidden]'); })[0];
     if(h1 && h) h1.focus({preventScroll:true});
   }
 }
